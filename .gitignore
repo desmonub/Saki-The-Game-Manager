@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# accounts and crosshairs saved by the app: plain text, never commit these
+id.txt
+username.txt
+pass.txt
+stusername.txt
+spass.txt
+crossname.txt
+crosscode.txt
